@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Modern E-Commerce Navbar</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsiv.css">
+
+</head>
+
+<body>
+
+
+  <!-- <------------------------------------------------header -------------------------------------------------->
+
+
+  <header class="navbar">
+    <!-- Logo -->
+    <div class="logo">
+      <!-- <i class="fa-solid fa-bag-shopping"></i> -->
+      Shop<span>X</span>
+    </div>
+
+    <!-- Menu -->
+    <nav class="nav-menu" id="navMenu">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Categories</a>
+      <a href="#">Deals</a>
+    </nav>
+
+    <!-- --------Right Icons--------- -->
+    <div class="nav-actions">
+      <div class="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search products">
+      </div>
+
+      <div class="icon cart cartIcon">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cartCount">0</span>
+      </div>
+
+      <div class="icon user">
+        <i class="fa-solid fa-user"></i>
+      </div>
+
+      <div class="user-profile" id="userProfile">
+  <p id="profileName">Hello, User</p>
+  <button id="logoutBtn">Logout</button>
+</div>
+
+      <div class="hamburger" id="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+
+
+  <!-- ---------------------------------Main Section----------------------------------------- -->
+
+
+  <main class="main-section">
+    <h1 class="section-title">Our Products</h1>
+    <div id="product-container" class="product-container">
+
+      <!-- render product danmicly   -->
+       </div>
+
+  <!--<------------------------------ Footer section ---------------------------------------------------------- -->
+<div id="toast"></div>
+
+  <script src="js/app.js" type="module"></script>
+</body>
+
+</html>

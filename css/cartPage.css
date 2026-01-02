@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f5f7fb, #eef1f6);
+}
+
+/* Navbar */
+.navbar {
+  background: #ffffff;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #ff6a00;
+}
+
+.back-link {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+/* Cart Container */
+.cart-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.cart-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.cart-length{
+  display: inline-block;
+  padding: 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  color: #e5e7eb;
+}
+
+/* Product Card */
+.productCardDiv {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.productCardDiv:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+}
+
+/* Image */
+.cardImgDiv {
+  height: 120px;
+  width: 120px;
+  background: #f3f4f6;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.cardImgDiv img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Product Info */
+.productInfo {
+  flex: 1;
+}
+
+.productInfo h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.productInfo p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.productInfo .price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111;
+}
+
+/* Buttons */
+.btnDiv {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.removeCart {
+  background: #f3f4f6;
+  color: #333;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.removeCart:hover {
+  background: #e5e7eb;
+}
+
+.buyProduct {
+  background: linear-gradient(135deg, #ff6a00, #ff8c1a);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.buyProduct:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+
+/* toast css  */
+#toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #333;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-20px);
+  transition: all 0.3s ease;
+  z-index: 9999;
+}
+
+#toast.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+#toast.success {
+  background: #16a34a;
+}
+
+#toast.remove {
+  background: #dc2626;
+}
+
+
+/* Responsive */
+@media (max-width: 600px) {
+  .productCardDiv {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cardImgDiv {
+    width: 100%;
+    height: 180px;
+  }
+
+  .btnDiv {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
